@@ -7,7 +7,7 @@ SPDX-License-Identifier: AGPL-3.0-only
 # Blue3 branding in this fork
 
 This fork uses Blue3 as its default identity for the login logo, browser title and favicon; light/dark primary colors.
-It is based on [Zextras/carbonio-login-ui](https://github.com/zextras/carbonio-login-ui) at `ecf413873f615acae2097c4279122ce3e488707b`.
+It is based on [Zextras/carbonio-login-ui](https://github.com/zextras/carbonio-login-ui) at `294395a2e862f8d67c0e2f8af92ca976f3ce839c`.
 Carbonio protocol names, package identifiers, copyright notices and upstream attribution are retained.
 
 The bundled PNGs are the existing Blue3 wordmark and symbol, copied without modification
